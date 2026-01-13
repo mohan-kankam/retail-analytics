@@ -1,5 +1,7 @@
 # Retail Analytics – End-to-End Flagship Capstone Project (Power BI + SQL)
 
+An industry-aligned end-to-end analytics project demonstrating SQL analysis, data modeling, DAX measures, and Power BI dashboards for retail business insights.
+
 ## 📌 Project Overview
 This is a complete end-to-end Retail Analytics capstone project designed to demonstrate real-world data analysis, SQL querying, data modeling, and Power BI dashboarding skills.
 
